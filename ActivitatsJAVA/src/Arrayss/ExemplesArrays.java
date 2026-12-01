@@ -1,4 +1,4 @@
-package Arrays;
+package Arrayss;
 
 public class ExemplesArrays {
     static void main() {
@@ -71,7 +71,7 @@ public class ExemplesArrays {
             }
             }
         return true;
-        }
     }
+}
 
 
